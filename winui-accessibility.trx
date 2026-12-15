@@ -1,0 +1,553 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="f290d570-e2c3-4d16-a511-fd6aa3dd7806" name="redacted-user@redacted-host 2026-12-15 12:44:24" runUser="redacted-host\redacted-user" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-15T12:44:24.1631481-08:00" queuing="2026-12-15T12:44:24.1631484-08:00" start="2026-12-15T12:44:06.3831220-08:00" finish="2026-12-15T12:47:45.1354287-08:00" />
+  <TestSettings name="default" id="39e6aaf7-1404-4297-bb98-686b6b22a4d2">
+    <Deployment runDeploymentRoot="redacted-user_redacted-host_2026-12-15_12_44_24" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="8f6a09eb-bcaa-4310-b717-c0a6d7799752" testId="e14413d8-6e87-b380-d608-0d72c9571489" testName="OpenClaw.Tray.UITests.AccessibilityScanTests.Page_PassesAccessibilityScan(pageName: &quot;SystemsPage&quot;, pageTag: &quot;systems&quot;, pageMarkerAutomationId: &quot;SystemsPageMarker&quot;)" computerName="redacted-host" duration="00:00:03.7026726" startTime="2026-12-15T12:44:41.3415181-08:00" endTime="2026-12-15T12:44:45.0494805-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8f6a09eb-bcaa-4310-b717-c0a6d7799752" />
+    <UnitTestResult executionId="ef15ba0d-2204-4df0-a243-0c5c685af3c8" testId="412ff651-d3f5-1789-8485-6be2073bbb96" testName="OpenClaw.Tray.UITests.AccessibilityScanTests.Page_PassesAccessibilityScan(pageName: &quot;NotificationsPage&quot;, pageTag: &quot;notifications&quot;, pageMarkerAutomationId: &quot;NotificationsPageMarker&quot;)" computerName="redacted-host" duration="00:00:01.6767569" startTime="2026-12-15T12:45:08.2798984-08:00" endTime="2026-12-15T12:45:09.9570604-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ef15ba0d-2204-4df0-a243-0c5c685af3c8" />
+    <UnitTestResult executionId="670eb7e5-c3f1-48d1-8fcd-75d92b31d7b7" testId="42ba6e53-ff69-a2a6-e55c-9135c039223f" testName="OpenClaw.Tray.UITests.NativeToolIdentityScreenshotProofTests.SyntheticNativeRows_RenderTrustedIdentitySafeInputAndTruthfulFallback" computerName="redacted-host" duration="00:00:02.8544170" startTime="2026-12-15T12:47:41.8777547-08:00" endTime="2026-12-15T12:47:44.7323033-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="670eb7e5-c3f1-48d1-8fcd-75d92b31d7b7">
+      <Output>
+        <StdOut>head=local&#xD;
+UIA expanded="Activity: 2 commands · 1 edit. 3 tools. Collapsed."&#xD;
+UIA expanded="Tool call $ powershell -NoProfile -Command Get-ChildItem .\src. Done."&#xD;
+UIA expanded="Tool call Apply Patch. Done."&#xD;
+UIA expanded="Tool call $ [redacted]. Done."&#xD;
+UIA input="command: powershell -NoProfile -Command Get-ChildItem .\src"&#xD;
+UIA input="file_path: src\OpenClaw.Chat\ChatTimelineReducer.cs"&#xD;
+UIA input="command: [redacted]"&#xD;
+forbidden proof-run-=absent&#xD;
+forbidden super-secret-value=absent&#xD;
+result=pass</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="fc19d0e6-4aaf-4d9b-bd55-b4eb5af8a593" testId="2e6d638b-944d-a503-6a5d-c2e2b1cb89ef" testName="OpenClaw.Tray.UITests.ReactorChatLayoutProofTests.ProductionRoot_ProjectsProviderHistoryAndChildQuestionIntoInlineWait" computerName="redacted-host" duration="00:00:00.7967795" startTime="2026-12-15T12:47:35.3375173-08:00" endTime="2026-12-15T12:47:36.1346342-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="fc19d0e6-4aaf-4d9b-bd55-b4eb5af8a593" />
+    <UnitTestResult executionId="e3797ae1-8a6c-4f2a-8915-fdc9de681c72" testId="57409742-86cb-9a30-63a1-bd36c066f6fc" testName="OpenClaw.Tray.UITests.AccessibilityScanTests.Page_PassesAccessibilityScan(pageName: &quot;AboutPage&quot;, pageTag: &quot;about&quot;, pageMarkerAutomationId: &quot;AboutPageMarker&quot;)" computerName="redacted-host" duration="00:00:01.7597687" startTime="2026-12-15T12:44:35.9112923-08:00" endTime="2026-12-15T12:44:37.6713747-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e3797ae1-8a6c-4f2a-8915-fdc9de681c72" />
+    <UnitTestResult executionId="0b68d138-a3a9-4c41-8970-83bd5de15e17" testId="435ca7af-4e07-8d55-89c0-685c62022214" testName="OpenClaw.Tray.UITests.SessionTitleBehaviorProofTests.DuplicateTitles_RenderDistinctly_AndOpenChatUsesOriginalKeys" computerName="redacted-host" duration="00:00:04.5554165" startTime="2026-12-15T12:44:19.5498023-08:00" endTime="2026-12-15T12:44:24.1116305-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0b68d138-a3a9-4c41-8970-83bd5de15e17">
+      <Output>
+        <StdOut>head=local&#xD;
+input key=agent:main:main displayName="OpenClaw Windows Tray"&#xD;
+input key=agent:main:fork displayName="OpenClaw Windows Tray"&#xD;
+UIA title key=agent:main:main value="OpenClaw Windows Tray"&#xD;
+UIA title key=agent:main:fork value="OpenClaw Windows Tray (2)"&#xD;
+UIA open-chat title="OpenClaw Windows Tray" selectedNavigation="Home" renderedSnapshotKey=agent:main:main&#xD;
+UIA open-chat title="OpenClaw Windows Tray (2)" selectedNavigation="OpenClaw Windows Tray (2)" renderedSnapshotKey=agent:main:fork&#xD;
+result=pass</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="97a0ae24-2210-4bb8-ac6a-685171d9165a" testId="2aa8cec1-3eff-3c6e-913c-7bcc21e3a254" testName="OpenClaw.Tray.UITests.GatewayFixtureUiTests.MainSearch_OpenPopupEmptyResultsAndAccessibleInputStatusPassAccessibility" computerName="redacted-host" duration="00:00:08.4492029" startTime="2026-12-15T12:47:16.5189861-08:00" endTime="2026-12-15T12:47:24.9675701-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="97a0ae24-2210-4bb8-ac6a-685171d9165a">
+      <Output>
+        <StdOut>Fixture run b3cac78474d24a0b9e34a394fdfc08f9, PID 24352, artifacts: [redacted-path]</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="ab57df07-7f21-462e-a08b-835a663ddd67" testId="53e9f7d2-6567-969d-e9af-306ac0ebad69" testName="OpenClaw.Tray.UITests.AccessibilityScanTests.Page_PassesAccessibilityScan(pageName: &quot;ChatPage&quot;, pageTag: &quot;chat&quot;, pageMarkerAutomationId: &quot;ChatComposerInput&quot;)" computerName="redacted-host" duration="00:00:01.4911687" startTime="2026-12-15T12:44:27.3853134-08:00" endTime="2026-12-15T12:44:28.8681988-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ab57df07-7f21-462e-a08b-835a663ddd67" />
+    <UnitTestResult executionId="52eac392-4762-4767-968e-66a4b1c72ba9" testId="c9d05070-cf5a-0a64-89b0-dbad9bd7698f" testName="OpenClaw.Tray.UITests.AccessibilityScanTests.Page_PassesAccessibilityScan(pageName: &quot;UsagePage&quot;, pageTag: &quot;usage&quot;, pageMarkerAutomationId: &quot;UsagePageMarker&quot;)" computerName="redacted-host" duration="00:00:01.7563567" startTime="2026-12-15T12:44:32.9860516-08:00" endTime="2026-12-15T12:44:34.7425974-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="52eac392-4762-4767-968e-66a4b1c72ba9" />
+    <UnitTestResult executionId="67ff2eee-3172-4bf2-bed0-20eacacb7309" testId="e83006a6-3c4e-5b99-77e3-6ae48e24638b" testName="OpenClaw.Tray.UITests.AccessibilityScanTests.Page_PassesAccessibilityScan(pageName: &quot;CronPage&quot;, pageTag: &quot;cron&quot;, pageMarkerAutomationId: &quot;CronPageMarker&quot;)" computerName="redacted-host" duration="00:00:02.4836689" startTime="2026-12-15T12:45:03.0179081-08:00" endTime="2026-12-15T12:45:05.5010922-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="67ff2eee-3172-4bf2-bed0-20eacacb7309" />
+    <UnitTestResult executionId="8461f4b8-a3c9-4034-87c5-bea7aaab7ce7" testId="6a8bf1e3-9c4c-7046-197b-92674de882b7" testName="OpenClaw.Tray.UITests.AccessibilityScanTests.Page_PassesAccessibilityScan(pageName: &quot;ConfigPage&quot;, pageTag: &quot;config&quot;, pageMarkerAutomationId: &quot;ConfigPageMarker&quot;)" computerName="redacted-host" duration="00:00:01.7051184" startTime="2026-12-15T12:44:39.6355271-08:00" endTime="2026-12-15T12:44:41.3405555-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8461f4b8-a3c9-4034-87c5-bea7aaab7ce7" />
+    <UnitTestResult executionId="0c2bf3ea-fb36-4a46-8c4a-fef5306b803d" testId="1a6de53c-cdf0-d781-9745-89300c088048" testName="OpenClaw.Tray.UITests.ReactorChatLayoutProofTests.SubagentWait_StatusChangesPreserveFocusAndAccessibleOrder" computerName="redacted-host" duration="00:00:03.1966566" startTime="2026-12-15T12:47:30.7827559-08:00" endTime="2026-12-15T12:47:33.9796633-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0c2bf3ea-fb36-4a46-8c4a-fef5306b803d" />
+    <UnitTestResult executionId="391f65fb-e866-4310-8532-b6feadbf563c" testId="b68fa210-ba57-eaa8-660c-0e82c9337f53" testName="OpenClaw.Tray.UITests.ReactorChatLayoutProofTests.SubagentWait_NamesCurrentWorkAndAttentionInlineWithoutTokenNoise(width: 480)" computerName="redacted-host" duration="00:00:00.8022966" startTime="2026-12-15T12:47:33.9804589-08:00" endTime="2026-12-15T12:47:34.7826642-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="391f65fb-e866-4310-8532-b6feadbf563c" />
+    <UnitTestResult executionId="1ca180d9-9d32-475f-8e43-1ecbd4df5b21" testId="9d1cc1ce-56a1-106d-15ba-c1019fc8db31" testName="OpenClaw.Tray.UITests.GatewayFixtureUiTests.General_AdvancedExpanderKeepsDiagnosticsToggleReachable" computerName="redacted-host" duration="00:00:06.7092316" startTime="2026-12-15T12:47:04.5554994-08:00" endTime="2026-12-15T12:47:11.2651671-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1ca180d9-9d32-475f-8e43-1ecbd4df5b21">
+      <Output>
+        <StdOut>Fixture run 9c76370946d14498b1800223f735a0ef, PID 9840, artifacts: [redacted-path]</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="9839dd3f-e1a5-443b-ba25-019c3762d984" testId="fcc8df5c-af89-d0bf-104a-7fd18ac613d8" testName="OpenClaw.Tray.UITests.GatewayFixtureUiTests.ConfigActions_ExposeNamesAfterSyntheticLocalEdit" computerName="redacted-host" duration="00:00:06.4287564" startTime="2026-12-15T12:46:35.3270635-08:00" endTime="2026-12-15T12:46:41.7546520-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9839dd3f-e1a5-443b-ba25-019c3762d984">
+      <Output>
+        <StdOut>Fixture run cefa5c6790624a6bb432fa08483ed5ed, PID 29196, artifacts: [redacted-path]
+Config schema and config.get responses completed.&#xD;
+Config tree peer id=[ListControl], Messages peer type=[ControlType.TreeItem].&#xD;
+Messages activation mounted the alpha editor.&#xD;
+Config save: name=[Save Changes], id=[SaveButton]</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="3d5652e1-0e39-48f4-9875-9c812a548da9" testId="02642e5a-9c75-3cc5-07dd-a34df490dac3" testName="OpenClaw.Tray.UITests.GatewayFixtureUiTests.ClipboardAccess_SupportsKeyboardSelectionAndFocusTraversal" computerName="redacted-host" duration="00:00:06.8866717" startTime="2026-12-15T12:45:47.2370494-08:00" endTime="2026-12-15T12:45:54.1235777-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3d5652e1-0e39-48f4-9875-9c812a548da9">
+      <Output>
+        <StdOut>Fixture run 1fca341049214c3fa363ce6bb8e4b0e3, PID 31028, artifacts: [redacted-path]</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="84af208e-cb00-4072-be99-b3a4005b96a1" testId="46dba8c2-25da-4f17-7f5c-5fb86609a738" testName="OpenClaw.Tray.UITests.AccessibilityScanTests.Page_PassesAccessibilityScan(pageName: &quot;WorkspacePage&quot;, pageTag: &quot;agent:main:workspace&quot;, pageMarkerAutomationId: &quot;WorkspacePageMarker&quot;)" computerName="redacted-host" duration="00:00:01.1678158" startTime="2026-12-15T12:44:34.7434797-08:00" endTime="2026-12-15T12:44:35.9110540-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="84af208e-cb00-4072-be99-b3a4005b96a1" />
+    <UnitTestResult executionId="c222b75c-32f8-4108-9e86-bf6ad27f0d17" testId="750f2a18-dc73-f478-02e1-5082d08210b0" testName="OpenClaw.Tray.UITests.AccessibilityScanTests.AutomationsDisconnected_PassesAccessibilityInBothThemes(theme: &quot;Light&quot;)" computerName="redacted-host" duration="00:00:07.3627164" startTime="2026-12-15T12:45:21.1648536-08:00" endTime="2026-12-15T12:45:28.5271029-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c222b75c-32f8-4108-9e86-bf6ad27f0d17" />
+    <UnitTestResult executionId="0b1faecc-b21b-487d-a4c1-3c283d90983e" testId="fd10a796-a6a0-31f4-811a-a04a0d30ae36" testName="OpenClaw.Tray.UITests.GatewayFixtureUiTests.SessionsList_ExposesItsNameOnTheActualPopulatedListPeer" computerName="redacted-host" duration="00:00:05.2505939" startTime="2026-12-15T12:47:11.2719112-08:00" endTime="2026-12-15T12:47:16.5172100-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0b1faecc-b21b-487d-a4c1-3c283d90983e">
+      <Output>
+        <StdOut>Fixture run 613e5eb3b1a9431ca52c59d07f097067, PID 24872, artifacts: [redacted-path]
+List peer: name=[Sessions], automationId=[SessionsHubList], class=[Microsoft.UI.Xaml.Controls.ItemsView], type=[ControlType.List]</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="6a999a3f-1b0c-4917-b995-bc59e1db0cdc" testId="ade66f52-4071-8805-63c4-cd1a56f1c27a" testName="OpenClaw.Tray.UITests.AccessibilityScanTests.SettingsExpanders_ExposeNamesWhenExpandedAndCollapsed(pageTag: &quot;settings&quot;, pageName: &quot;SettingsPage&quot;, pageMarkerAutomationId: &quot;SettingsPageMarker&quot;, automationId: &quot;GeneralNotificationsCard&quot;, expectedName: &quot;Show notifications&quot;)" computerName="redacted-host" duration="00:00:01.2638687" startTime="2026-12-15T12:45:11.2071570-08:00" endTime="2026-12-15T12:45:12.4714255-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6a999a3f-1b0c-4917-b995-bc59e1db0cdc" />
+    <UnitTestResult executionId="dd8229c9-37fa-4afa-9b39-917f229ef26d" testId="7fa9d7f3-db79-731f-9e81-b135284efbac" testName="OpenClaw.Tray.UITests.AccessibilityScanTests.Page_PassesAccessibilityScan(pageName: &quot;SettingsPage&quot;, pageTag: &quot;settings&quot;, pageMarkerAutomationId: &quot;SettingsPageMarker&quot;)" computerName="redacted-host" duration="00:00:02.6182483" startTime="2026-12-15T12:44:28.8685101-08:00" endTime="2026-12-15T12:44:31.4871259-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="dd8229c9-37fa-4afa-9b39-917f229ef26d" />
+    <UnitTestResult executionId="a6f7fdff-1ad3-4ce3-9977-c117003f691a" testId="cfc7a652-bf93-f5b8-d775-98759f9a5fb1" testName="OpenClaw.Tray.UITests.AccessibilityScanTests.Page_PassesAccessibilityScan(pageName: &quot;ConnectionPage&quot;, pageTag: &quot;connection&quot;, pageMarkerAutomationId: &quot;ConnectionPageMarker&quot;)" computerName="redacted-host" duration="00:00:04.0642516" startTime="2026-12-15T12:44:45.0506443-08:00" endTime="2026-12-15T12:44:49.1144995-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a6f7fdff-1ad3-4ce3-9977-c117003f691a" />
+    <UnitTestResult executionId="db8a4c8a-66dd-4872-895c-0537a13c0740" testId="49b94505-0724-716a-e774-e8d5b64afe34" testName="OpenClaw.Tray.UITests.ReactorChatLayoutProofTests.SubagentWait_NamesCurrentWorkAndAttentionInlineWithoutTokenNoise(width: 1100)" computerName="redacted-host" duration="00:00:00.5539084" startTime="2026-12-15T12:47:34.7828184-08:00" endTime="2026-12-15T12:47:35.3371331-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="db8a4c8a-66dd-4872-895c-0537a13c0740" />
+    <UnitTestResult executionId="a16a786c-7205-4bba-9a85-9b4e817117af" testId="fe922cae-9c99-512b-cd61-2c2b7436fef0" testName="OpenClaw.Tray.UITests.GatewayFixtureUiTests.SettingsPages_GroupPreferencesInGeneral_AndKeepConnectionAboutAndConsentSeparate" computerName="redacted-host" duration="00:00:20.8281680" startTime="2026-12-15T12:46:06.4006029-08:00" endTime="2026-12-15T12:46:27.2287390-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a16a786c-7205-4bba-9a85-9b4e817117af">
+      <Output>
+        <StdOut>Fixture run 33382feff1ae419a809119707e9ad5a1, PID 1860, artifacts: [redacted-path]</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="778980e6-175a-4b85-8202-68e6e1da5005" testId="2301a1c4-718a-c958-d3ca-03fadbea6434" testName="OpenClaw.Tray.UITests.GatewayFixtureUiTests.ConnectionGlancePills_ExplainTheirStateAndOpenTheMatchingDashboardViews" computerName="redacted-host" duration="00:00:08.1576912" startTime="2026-12-15T12:45:39.0787619-08:00" endTime="2026-12-15T12:45:47.2364209-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="778980e6-175a-4b85-8202-68e6e1da5005">
+      <Output>
+        <StdOut>Fixture run baa42f14576843c4aec0193b6075139c, PID 48768, artifacts: [redacted-path]</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="1175eb58-00e8-438e-8118-ed0cdd444480" testId="29eb2800-3ed1-84fc-efe2-7c178b9a03f3" testName="OpenClaw.Tray.UITests.AccessibilityScanTests.Page_PassesAccessibilityScan(pageName: &quot;DebugPage&quot;, pageTag: &quot;debug&quot;, pageMarkerAutomationId: &quot;DebugPageMarker&quot;)" computerName="redacted-host" duration="00:00:02.7775021" startTime="2026-12-15T12:45:05.5022836-08:00" endTime="2026-12-15T12:45:08.2792425-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1175eb58-00e8-438e-8118-ed0cdd444480" />
+    <UnitTestResult executionId="a31e3ca6-4de0-4f35-bd6a-af6cb9ab73e9" testId="1fab0f1c-132f-62eb-d739-61ca20cc2dcd" testName="OpenClaw.Tray.UITests.AccessibilityScanTests.Page_PassesAccessibilityScan(pageName: &quot;DashboardsPage&quot;, pageTag: &quot;dashboards&quot;, pageMarkerAutomationId: &quot;DashboardsOpenConnection&quot;)" computerName="redacted-host" duration="00:00:04.0840945" startTime="2026-12-15T12:44:49.1154588-08:00" endTime="2026-12-15T12:44:53.2158426-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a31e3ca6-4de0-4f35-bd6a-af6cb9ab73e9" />
+    <UnitTestResult executionId="f7183698-99b8-4705-b218-0e93dbc37d6d" testId="278abd8d-a1a2-4f64-4ece-094a70abe6e4" testName="OpenClaw.Tray.UITests.AccessibilityScanTests.AutomationsDisconnected_PassesAccessibilityInBothThemes(theme: &quot;Dark&quot;)" computerName="redacted-host" duration="00:00:07.1635147" startTime="2026-12-15T12:45:13.9984831-08:00" endTime="2026-12-15T12:45:21.1629033-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f7183698-99b8-4705-b218-0e93dbc37d6d" />
+    <UnitTestResult executionId="5eadd333-c22e-406f-989c-d6c20636b057" testId="44c86eb2-434a-4725-0e88-bf079e6ae0c9" testName="OpenClaw.Tray.UITests.GatewayFixtureUiTests.SessionsRows_TabEntersExpandedRowActions" computerName="redacted-host" duration="00:00:08.0942360" startTime="2026-12-15T12:46:27.2292103-08:00" endTime="2026-12-15T12:46:35.3243039-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5eadd333-c22e-406f-989c-d6c20636b057">
+      <Output>
+        <StdOut>Fixture run 57cfbbb57bd54b7499870aaaffd0fff3, PID 4968, artifacts: [redacted-path]
+Before Tab: name=[Fixture: 240-message conversation, Not available, 8/20/2026] type=[ControlType.Button] id=[SessionsHubRow:agent:main:fixture-long].&#xD;
+After Tab 1: name=[Open Fixture: 240-message conversation in chat] type=[ControlType.Button].&#xD;
+After Tab 2: name=[Rename…] type=[ControlType.Button].&#xD;
+After Tab 3: name=[Pin session] type=[ControlType.Button].&#xD;
+After Tab 4: name=[Mark as unread] type=[ControlType.Button].&#xD;
+After Tab 5: name=[Archive session] type=[ControlType.Button].&#xD;
+After Tab 6: name=[More actions for Fixture: 240-message conversation] type=[ControlType.Button].</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="d565fc00-3ee7-4e6e-ad6f-78208289d8cd" testId="5e711195-60fa-aae2-23f1-664d7bd3f2b4" testName="OpenClaw.Tray.UITests.HistoryCollisionScreenshotProofTests.HistoryReplay_ShowsFlattenedBashIdentityWithoutCollision" computerName="redacted-host" duration="00:00:04.3060941" startTime="2026-12-15T12:45:34.5952210-08:00" endTime="2026-12-15T12:45:38.9013863-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d565fc00-3ee7-4e6e-ad6f-78208289d8cd">
+      <Output>
+        <StdOut>head=local&#xD;
+UIA tool="Tool call $ synthetic flattened id: history-tool-1. Done."&#xD;
+UIA input="command: synthetic flattened id: history-tool-1"&#xD;
+UIA output="flattened output owned by history-tool-1"&#xD;
+forbidden unverified-flat-id=absent&#xD;
+forbidden unverified-flat-run=absent&#xD;
+result=pass</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="e13a2f13-f335-4be1-828f-bff0a4cda169" testId="cfb210a6-a864-d49e-111a-190e95374078" testName="OpenClaw.Tray.UITests.GatewayFixtureUiTests.ClipboardAccess_ExposesNamedSelectableOptions" computerName="redacted-host" duration="00:00:05.3859212" startTime="2026-12-15T12:47:24.9696192-08:00" endTime="2026-12-15T12:47:30.3542374-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e13a2f13-f335-4be1-828f-bff0a4cda169">
+      <Output>
+        <StdOut>Fixture run d55cc23a49364cabba923434541aa34f, PID 5516, artifacts: [redacted-path]</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="0de6b030-55b0-4398-a7d1-bfc3997334cb" testId="cdc83721-8468-a377-bc64-80b15ffa46ee" testName="OpenClaw.Tray.UITests.AccessibilityScanTests.Page_PassesAccessibilityScan(pageName: &quot;SessionsPage&quot;, pageTag: &quot;sessions&quot;, pageMarkerAutomationId: &quot;SessionsPageMarker&quot;)" computerName="redacted-host" duration="00:00:05.1450946" startTime="2026-12-15T12:44:53.2166748-08:00" endTime="2026-12-15T12:44:58.3706180-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0de6b030-55b0-4398-a7d1-bfc3997334cb" />
+    <UnitTestResult executionId="8f514016-c31c-4229-bed8-d0dc873c1b31" testId="09782ea8-05a9-2536-d1b8-aca152b9b48a" testName="OpenClaw.Tray.UITests.AccessibilityScanTests.Page_PassesAccessibilityScan(pageName: &quot;ChatPage&quot;, pageTag: &quot;workspace&quot;, pageMarkerAutomationId: &quot;ChatComposerInput&quot;)" computerName="redacted-host" duration="00:00:01.4978422" startTime="2026-12-15T12:44:31.4879607-08:00" endTime="2026-12-15T12:44:32.9857055-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8f514016-c31c-4229-bed8-d0dc873c1b31" />
+    <UnitTestResult executionId="74a116fd-523e-4833-a105-c9c7d1b3a44b" testId="fdad6d27-6d5d-a0d9-a8e8-d03323d65c23" testName="OpenClaw.Tray.UITests.GatewayFixtureUiTests.ConfigRemove_ExposesNameAndDistinctRowAssociation" computerName="redacted-host" duration="00:00:05.5561197" startTime="2026-12-15T12:45:54.1242696-08:00" endTime="2026-12-15T12:45:59.6803539-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="74a116fd-523e-4833-a105-c9c7d1b3a44b">
+      <Output>
+        <StdOut>Fixture run 8c38cecc1f7b475db3021413d0c037af, PID 18112, artifacts: [redacted-path]
+Config schema and config.get responses completed.&#xD;
+Config tree peer id=[ListControl], Messages peer type=[ControlType.TreeItem].&#xD;
+Messages activation mounted the alpha editor.&#xD;
+Row geometry: edit=[1524,1184,481,60], adjacent buttons=1.&#xD;
+Adjacent button: class=[Button] id=[] name=[Remove item] bounds=[2023,1184,60,60].&#xD;
+Row geometry: edit=[1524,1282,481,59], adjacent buttons=1.&#xD;
+Adjacent button: class=[Button] id=[] name=[Remove item] bounds=[2023,1282,60,59].&#xD;
+Alpha remove: name=[Remove item], type=[ControlType.Button]; Bravo remove: name=[Remove item].</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="58ac7bcc-f12c-4f55-9831-c6b9b81b2110" testId="46016fba-8351-9f89-f4fd-c17694f93f48" testName="OpenClaw.Tray.UITests.GatewayFixtureUiTests.NotificationOptions_ExposeContextAndSupportKeyboardTraversal" computerName="redacted-host" duration="00:00:05.5073601" startTime="2026-12-15T12:46:41.7562004-08:00" endTime="2026-12-15T12:46:47.2635903-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="58ac7bcc-f12c-4f55-9831-c6b9b81b2110">
+      <Output>
+        <StdOut>Fixture run e0444faffe2f44bd8d9d76897f554820, PID 18936, artifacts: [redacted-path]
+Notification heading ancestry: ControlType.Text:[Show notifications for:] -&gt; ControlType.Group:[] -&gt; ControlType.Button:[Show notifications] -&gt; ControlType.Group:[Show notifications] -&gt; ControlType.Pane:[] -&gt; ControlType.Custom:[Main navigation] -&gt; ControlType.Pane:[] -&gt; ControlType.Pane:[]&#xD;
+First notification checkbox ancestry: ControlType.CheckBox:[Health alerts] -&gt; ControlType.Group:[] -&gt; ControlType.Button:[Show notifications] -&gt; ControlType.Group:[Show notifications] -&gt; ControlType.Pane:[] -&gt; ControlType.Custom:[Main navigation] -&gt; ControlType.Pane:[] -&gt; ControlType.Pane:[]&#xD;
+Notification Tab sequence: Health alerts | Urgent messages | Reminders | Email summaries | Calendar events | Build notifications | Stock alerts | Info messages</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="4891ecf2-cf74-4b57-926d-8801c38c7e84" testId="adc487d2-9a2d-58f1-dc9c-d81dc8651cba" testName="OpenClaw.Tray.UITests.AccessibilityScanTests.ChatComposerControls_ExposeOnscreenLayoutThroughUia" computerName="redacted-host" duration="00:00:01.5255607" startTime="2026-12-15T12:45:12.4718389-08:00" endTime="2026-12-15T12:45:13.9981885-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4891ecf2-cf74-4b57-926d-8801c38c7e84" />
+    <UnitTestResult executionId="0a86670e-1664-4918-a735-df9419dd088e" testId="c1d4cf71-8236-b6bc-d329-afe8c9403721" testName="OpenClaw.Tray.UITests.AccessibilityScanTests.SettingsExpanders_ExposeNamesWhenExpandedAndCollapsed(pageTag: &quot;sandbox&quot;, pageName: &quot;SandboxPage&quot;, pageMarkerAutomationId: &quot;SandboxPageMarker&quot;, automationId: &quot;ScopeExpander&quot;, expectedName: &quot;What gets contained&quot;)" computerName="redacted-host" duration="00:00:01.2484940" startTime="2026-12-15T12:45:09.9582254-08:00" endTime="2026-12-15T12:45:11.2067198-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0a86670e-1664-4918-a735-df9419dd088e" />
+    <UnitTestResult executionId="e56bba05-5b51-4a25-8d35-4f92c45d0de2" testId="bf7b6679-d777-8fdc-f8fb-cfde8626c2e0" testName="OpenClaw.Tray.UITests.AccessibilityScanTests.Page_PassesAccessibilityScan(pageName: &quot;VoiceSettingsPage&quot;, pageTag: &quot;voice&quot;, pageMarkerAutomationId: &quot;VoiceSettingsPageMarker&quot;)" computerName="redacted-host" duration="00:00:01.9624818" startTime="2026-12-15T12:44:37.6715966-08:00" endTime="2026-12-15T12:44:39.6346885-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e56bba05-5b51-4a25-8d35-4f92c45d0de2" />
+    <UnitTestResult executionId="3aa13e83-d3d6-46c3-a90d-66617cd5134c" testId="b2507ce5-4f45-8437-b178-ac6d2c51a650" testName="OpenClaw.Tray.UITests.AccessibilityScanTests.Page_PassesAccessibilityScan(pageName: &quot;SandboxPage&quot;, pageTag: &quot;sandbox&quot;, pageMarkerAutomationId: &quot;SandboxPageMarker&quot;)" computerName="redacted-host" duration="00:00:04.6394692" startTime="2026-12-15T12:44:58.3721114-08:00" endTime="2026-12-15T12:45:03.0166866-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3aa13e83-d3d6-46c3-a90d-66617cd5134c" />
+    <UnitTestResult executionId="fd22c464-897d-4af5-b16e-11f39c70eea5" testId="fdf192a6-420d-4131-3a3b-ca64ddf0856c" testName="OpenClaw.Tray.UITests.GatewayFixtureUiTests.ConfigRemove_KeyboardReachabilityAndDiscardRestoresRows" computerName="redacted-host" duration="00:00:06.7193299" startTime="2026-12-15T12:45:59.6809139-08:00" endTime="2026-12-15T12:46:06.4001960-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="fd22c464-897d-4af5-b16e-11f39c70eea5">
+      <Output>
+        <StdOut>Fixture run ed151db3b64645c88ade13b3b37a0229, PID 20324, artifacts: [redacted-path]
+Config schema and config.get responses completed.&#xD;
+Config tree peer id=[ListControl], Messages peer type=[ControlType.TreeItem].&#xD;
+Messages activation mounted the alpha editor.&#xD;
+Row geometry: edit=[1216,876,481,60], adjacent buttons=1.&#xD;
+Adjacent button: class=[Button] id=[] name=[Remove item] bounds=[1715,876,60,60].&#xD;
+Focus after removal: type=[ControlType.Button] id=[].&#xD;
+Row geometry: edit=[1216,876,481,60], adjacent buttons=1.&#xD;
+Adjacent button: class=[Button] id=[] name=[Remove item] bounds=[1715,876,60,60].</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="71ba84fb-6dcb-47c5-86b5-8bbb5e390fc0" testId="267933fc-2b48-0dae-146a-7a985461f2be" testName="OpenClaw.Tray.UITests.GatewayFixtureUiTests.UsageRows_StayReadableAcrossChangedSnapshotAndPeriodSwitch" computerName="redacted-host" duration="00:00:09.3438542" startTime="2026-12-15T12:46:55.2113582-08:00" endTime="2026-12-15T12:47:04.5550003-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="71ba84fb-6dcb-47c5-86b5-8bbb5e390fc0">
+      <Output>
+        <StdOut>Fixture run dbfad26de5a948248f0d9de39cc58c6c, PID 29388, artifacts: [redacted-path]
+Initial rows: provider=[Fixture Provider, Pro, Quota · 37%, Fixture quota warning], empty=[Fixture Empty], day1=[Monday, December 14, 2026: $0.75], day2=[Sunday, December 13, 2026: $0.50].&#xD;
+Changed rows: provider=[Fixture Provider, Pro, Quota · 53%, Fixture changed warning], day1=[Monday, December 14, 2026: $1.50], 30 days=[Monday, December 14, 2026: $2.50], 7 days=[Monday, December 14, 2026: $1.50].</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="2653d5b4-48e6-451b-8653-85233c7a937d" testId="11951a4d-28ed-9708-cb55-f062f46860af" testName="OpenClaw.Tray.UITests.AccessibilityScanTests.Page_PassesAccessibilityScan(pageName: &quot;PermissionsPage&quot;, pageTag: &quot;permissions&quot;, pageMarkerAutomationId: &quot;PermissionsPageMarker&quot;)" computerName="redacted-host" duration="00:00:03.2543112" startTime="2026-12-15T12:44:24.1426470-08:00" endTime="2026-12-15T12:44:27.3765179-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2653d5b4-48e6-451b-8653-85233c7a937d" />
+    <UnitTestResult executionId="e037937f-a3e5-40c2-9c07-7e54122ac95d" testId="0b03cf35-3bf7-bce7-a104-adfdd8905972" testName="OpenClaw.Tray.UITests.GatewayFixtureUiTests.NotificationOptions_ExposeTheEightNamedTogglePeers" computerName="redacted-host" duration="00:00:07.9464385" startTime="2026-12-15T12:46:47.2652276-08:00" endTime="2026-12-15T12:46:55.2107186-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e037937f-a3e5-40c2-9c07-7e54122ac95d">
+      <Output>
+        <StdOut>Fixture run 793b1f1111b649e8a499d152b19fce15, PID 4136, artifacts: [redacted-path]</StdOut>
+      </Output>
+    </UnitTestResult>
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="OpenClaw.Tray.UITests.GatewayFixtureUiTests.ConfigRemove_ExposesNameAndDistinctRowAssociation" storage="[redacted-path]" id="fdad6d27-6d5d-a0d9-a8e8-d03323d65c23">
+      <Execution id="74a116fd-523e-4833-a105-c9c7d1b3a44b" />
+      <TestMethod codeBase="[redacted-path]" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="OpenClaw.Tray.UITests.GatewayFixtureUiTests" name="ConfigRemove_ExposesNameAndDistinctRowAssociation" />
+    </UnitTest>
+    <UnitTest name="OpenClaw.Tray.UITests.GatewayFixtureUiTests.ClipboardAccess_SupportsKeyboardSelectionAndFocusTraversal" storage="[redacted-path]" id="02642e5a-9c75-3cc5-07dd-a34df490dac3">
+      <Execution id="3d5652e1-0e39-48f4-9875-9c812a548da9" />
+      <TestMethod codeBase="[redacted-path]" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="OpenClaw.Tray.UITests.GatewayFixtureUiTests" name="ClipboardAccess_SupportsKeyboardSelectionAndFocusTraversal" />
+    </UnitTest>
+    <UnitTest name="OpenClaw.Tray.UITests.AccessibilityScanTests.Page_PassesAccessibilityScan(pageName: &quot;ConnectionPage&quot;, pageTag: &quot;connection&quot;, pageMarkerAutomationId: &quot;ConnectionPageMarker&quot;)" storage="[redacted-path]" id="cfc7a652-bf93-f5b8-d775-98759f9a5fb1">
+      <Execution id="a6f7fdff-1ad3-4ce3-9977-c117003f691a" />
+      <TestMethod codeBase="[redacted-path]" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="OpenClaw.Tray.UITests.AccessibilityScanTests" name="Page_PassesAccessibilityScan" />
+    </UnitTest>
+    <UnitTest name="OpenClaw.Tray.UITests.GatewayFixtureUiTests.SessionsRows_TabEntersExpandedRowActions" storage="[redacted-path]" id="44c86eb2-434a-4725-0e88-bf079e6ae0c9">
+      <Execution id="5eadd333-c22e-406f-989c-d6c20636b057" />
+      <TestMethod codeBase="[redacted-path]" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="OpenClaw.Tray.UITests.GatewayFixtureUiTests" name="SessionsRows_TabEntersExpandedRowActions" />
+    </UnitTest>
+    <UnitTest name="OpenClaw.Tray.UITests.AccessibilityScanTests.Page_PassesAccessibilityScan(pageName: &quot;ConfigPage&quot;, pageTag: &quot;config&quot;, pageMarkerAutomationId: &quot;ConfigPageMarker&quot;)" storage="[redacted-path]" id="6a8bf1e3-9c4c-7046-197b-92674de882b7">
+      <Execution id="8461f4b8-a3c9-4034-87c5-bea7aaab7ce7" />
+      <TestMethod codeBase="[redacted-path]" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="OpenClaw.Tray.UITests.AccessibilityScanTests" name="Page_PassesAccessibilityScan" />
+    </UnitTest>
+    <UnitTest name="OpenClaw.Tray.UITests.GatewayFixtureUiTests.General_AdvancedExpanderKeepsDiagnosticsToggleReachable" storage="[redacted-path]" id="9d1cc1ce-56a1-106d-15ba-c1019fc8db31">
+      <Execution id="1ca180d9-9d32-475f-8e43-1ecbd4df5b21" />
+      <TestMethod codeBase="[redacted-path]" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="OpenClaw.Tray.UITests.GatewayFixtureUiTests" name="General_AdvancedExpanderKeepsDiagnosticsToggleReachable" />
+    </UnitTest>
+    <UnitTest name="OpenClaw.Tray.UITests.NativeToolIdentityScreenshotProofTests.SyntheticNativeRows_RenderTrustedIdentitySafeInputAndTruthfulFallback" storage="[redacted-path]" id="42ba6e53-ff69-a2a6-e55c-9135c039223f">
+      <Execution id="670eb7e5-c3f1-48d1-8fcd-75d92b31d7b7" />
+      <TestMethod codeBase="[redacted-path]" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="OpenClaw.Tray.UITests.NativeToolIdentityScreenshotProofTests" name="SyntheticNativeRows_RenderTrustedIdentitySafeInputAndTruthfulFallback" />
+    </UnitTest>
+    <UnitTest name="OpenClaw.Tray.UITests.GatewayFixtureUiTests.ConfigRemove_KeyboardReachabilityAndDiscardRestoresRows" storage="[redacted-path]" id="fdf192a6-420d-4131-3a3b-ca64ddf0856c">
+      <Execution id="fd22c464-897d-4af5-b16e-11f39c70eea5" />
+      <TestMethod codeBase="[redacted-path]" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="OpenClaw.Tray.UITests.GatewayFixtureUiTests" name="ConfigRemove_KeyboardReachabilityAndDiscardRestoresRows" />
+    </UnitTest>
+    <UnitTest name="OpenClaw.Tray.UITests.GatewayFixtureUiTests.MainSearch_OpenPopupEmptyResultsAndAccessibleInputStatusPassAccessibility" storage="[redacted-path]" id="2aa8cec1-3eff-3c6e-913c-7bcc21e3a254">
+      <Execution id="97a0ae24-2210-4bb8-ac6a-685171d9165a" />
+      <TestMethod codeBase="[redacted-path]" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="OpenClaw.Tray.UITests.GatewayFixtureUiTests" name="MainSearch_OpenPopupEmptyResultsAndAccessibleInputStatusPassAccessibility" />
+    </UnitTest>
+    <UnitTest name="OpenClaw.Tray.UITests.GatewayFixtureUiTests.NotificationOptions_ExposeTheEightNamedTogglePeers" storage="[redacted-path]" id="0b03cf35-3bf7-bce7-a104-adfdd8905972">
+      <Execution id="e037937f-a3e5-40c2-9c07-7e54122ac95d" />
+      <TestMethod codeBase="[redacted-path]" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="OpenClaw.Tray.UITests.GatewayFixtureUiTests" name="NotificationOptions_ExposeTheEightNamedTogglePeers" />
+    </UnitTest>
+    <UnitTest name="OpenClaw.Tray.UITests.AccessibilityScanTests.Page_PassesAccessibilityScan(pageName: &quot;VoiceSettingsPage&quot;, pageTag: &quot;voice&quot;, pageMarkerAutomationId: &quot;VoiceSettingsPageMarker&quot;)" storage="[redacted-path]" id="bf7b6679-d777-8fdc-f8fb-cfde8626c2e0">
+      <Execution id="e56bba05-5b51-4a25-8d35-4f92c45d0de2" />
+      <TestMethod codeBase="[redacted-path]" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="OpenClaw.Tray.UITests.AccessibilityScanTests" name="Page_PassesAccessibilityScan" />
+    </UnitTest>
+    <UnitTest name="OpenClaw.Tray.UITests.AccessibilityScanTests.Page_PassesAccessibilityScan(pageName: &quot;CronPage&quot;, pageTag: &quot;cron&quot;, pageMarkerAutomationId: &quot;CronPageMarker&quot;)" storage="[redacted-path]" id="e83006a6-3c4e-5b99-77e3-6ae48e24638b">
+      <Execution id="67ff2eee-3172-4bf2-bed0-20eacacb7309" />
+      <TestMethod codeBase="[redacted-path]" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="OpenClaw.Tray.UITests.AccessibilityScanTests" name="Page_PassesAccessibilityScan" />
+    </UnitTest>
+    <UnitTest name="OpenClaw.Tray.UITests.AccessibilityScanTests.SettingsExpanders_ExposeNamesWhenExpandedAndCollapsed(pageTag: &quot;sandbox&quot;, pageName: &quot;SandboxPage&quot;, pageMarkerAutomationId: &quot;SandboxPageMarker&quot;, automationId: &quot;ScopeExpander&quot;, expectedName: &quot;What gets contained&quot;)" storage="[redacted-path]" id="c1d4cf71-8236-b6bc-d329-afe8c9403721">
+      <Execution id="0a86670e-1664-4918-a735-df9419dd088e" />
+      <TestMethod codeBase="[redacted-path]" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="OpenClaw.Tray.UITests.AccessibilityScanTests" name="SettingsExpanders_ExposeNamesWhenExpandedAndCollapsed" />
+    </UnitTest>
+    <UnitTest name="OpenClaw.Tray.UITests.ReactorChatLayoutProofTests.SubagentWait_NamesCurrentWorkAndAttentionInlineWithoutTokenNoise(width: 1100)" storage="[redacted-path]" id="49b94505-0724-716a-e774-e8d5b64afe34">
+      <Execution id="db8a4c8a-66dd-4872-895c-0537a13c0740" />
+      <TestMethod codeBase="[redacted-path]" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="OpenClaw.Tray.UITests.ReactorChatLayoutProofTests" name="SubagentWait_NamesCurrentWorkAndAttentionInlineWithoutTokenNoise" />
+    </UnitTest>
+    <UnitTest name="OpenClaw.Tray.UITests.GatewayFixtureUiTests.NotificationOptions_ExposeContextAndSupportKeyboardTraversal" storage="[redacted-path]" id="46016fba-8351-9f89-f4fd-c17694f93f48">
+      <Execution id="58ac7bcc-f12c-4f55-9831-c6b9b81b2110" />
+      <TestMethod codeBase="[redacted-path]" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="OpenClaw.Tray.UITests.GatewayFixtureUiTests" name="NotificationOptions_ExposeContextAndSupportKeyboardTraversal" />
+    </UnitTest>
+    <UnitTest name="OpenClaw.Tray.UITests.ReactorChatLayoutProofTests.ProductionRoot_ProjectsProviderHistoryAndChildQuestionIntoInlineWait" storage="[redacted-path]" id="2e6d638b-944d-a503-6a5d-c2e2b1cb89ef">
+      <Execution id="fc19d0e6-4aaf-4d9b-bd55-b4eb5af8a593" />
+      <TestMethod codeBase="[redacted-path]" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="OpenClaw.Tray.UITests.ReactorChatLayoutProofTests" name="ProductionRoot_ProjectsProviderHistoryAndChildQuestionIntoInlineWait" />
+    </UnitTest>
+    <UnitTest name="OpenClaw.Tray.UITests.GatewayFixtureUiTests.SessionsList_ExposesItsNameOnTheActualPopulatedListPeer" storage="[redacted-path]" id="fd10a796-a6a0-31f4-811a-a04a0d30ae36">
+      <Execution id="0b1faecc-b21b-487d-a4c1-3c283d90983e" />
+      <TestMethod codeBase="[redacted-path]" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="OpenClaw.Tray.UITests.GatewayFixtureUiTests" name="SessionsList_ExposesItsNameOnTheActualPopulatedListPeer" />
+    </UnitTest>
+    <UnitTest name="OpenClaw.Tray.UITests.GatewayFixtureUiTests.SettingsPages_GroupPreferencesInGeneral_AndKeepConnectionAboutAndConsentSeparate" storage="[redacted-path]" id="fe922cae-9c99-512b-cd61-2c2b7436fef0">
+      <Execution id="a16a786c-7205-4bba-9a85-9b4e817117af" />
+      <TestMethod codeBase="[redacted-path]" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="OpenClaw.Tray.UITests.GatewayFixtureUiTests" name="SettingsPages_GroupPreferencesInGeneral_AndKeepConnectionAboutAndConsentSeparate" />
+    </UnitTest>
+    <UnitTest name="OpenClaw.Tray.UITests.AccessibilityScanTests.Page_PassesAccessibilityScan(pageName: &quot;DebugPage&quot;, pageTag: &quot;debug&quot;, pageMarkerAutomationId: &quot;DebugPageMarker&quot;)" storage="[redacted-path]" id="29eb2800-3ed1-84fc-efe2-7c178b9a03f3">
+      <Execution id="1175eb58-00e8-438e-8118-ed0cdd444480" />
+      <TestMethod codeBase="[redacted-path]" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="OpenClaw.Tray.UITests.AccessibilityScanTests" name="Page_PassesAccessibilityScan" />
+    </UnitTest>
+    <UnitTest name="OpenClaw.Tray.UITests.GatewayFixtureUiTests.ClipboardAccess_ExposesNamedSelectableOptions" storage="[redacted-path]" id="cfb210a6-a864-d49e-111a-190e95374078">
+      <Execution id="e13a2f13-f335-4be1-828f-bff0a4cda169" />
+      <TestMethod codeBase="[redacted-path]" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="OpenClaw.Tray.UITests.GatewayFixtureUiTests" name="ClipboardAccess_ExposesNamedSelectableOptions" />
+    </UnitTest>
+    <UnitTest name="OpenClaw.Tray.UITests.AccessibilityScanTests.Page_PassesAccessibilityScan(pageName: &quot;UsagePage&quot;, pageTag: &quot;usage&quot;, pageMarkerAutomationId: &quot;UsagePageMarker&quot;)" storage="[redacted-path]" id="c9d05070-cf5a-0a64-89b0-dbad9bd7698f">
+      <Execution id="52eac392-4762-4767-968e-66a4b1c72ba9" />
+      <TestMethod codeBase="[redacted-path]" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="OpenClaw.Tray.UITests.AccessibilityScanTests" name="Page_PassesAccessibilityScan" />
+    </UnitTest>
+    <UnitTest name="OpenClaw.Tray.UITests.GatewayFixtureUiTests.UsageRows_StayReadableAcrossChangedSnapshotAndPeriodSwitch" storage="[redacted-path]" id="267933fc-2b48-0dae-146a-7a985461f2be">
+      <Execution id="71ba84fb-6dcb-47c5-86b5-8bbb5e390fc0" />
+      <TestMethod codeBase="[redacted-path]" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="OpenClaw.Tray.UITests.GatewayFixtureUiTests" name="UsageRows_StayReadableAcrossChangedSnapshotAndPeriodSwitch" />
+    </UnitTest>
+    <UnitTest name="OpenClaw.Tray.UITests.AccessibilityScanTests.AutomationsDisconnected_PassesAccessibilityInBothThemes(theme: &quot;Dark&quot;)" storage="[redacted-path]" id="278abd8d-a1a2-4f64-4ece-094a70abe6e4">
+      <Execution id="f7183698-99b8-4705-b218-0e93dbc37d6d" />
+      <TestMethod codeBase="[redacted-path]" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="OpenClaw.Tray.UITests.AccessibilityScanTests" name="AutomationsDisconnected_PassesAccessibilityInBothThemes" />
+    </UnitTest>
+    <UnitTest name="OpenClaw.Tray.UITests.SessionTitleBehaviorProofTests.DuplicateTitles_RenderDistinctly_AndOpenChatUsesOriginalKeys" storage="[redacted-path]" id="435ca7af-4e07-8d55-89c0-685c62022214">
+      <Execution id="0b68d138-a3a9-4c41-8970-83bd5de15e17" />
+      <TestMethod codeBase="[redacted-path]" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="OpenClaw.Tray.UITests.SessionTitleBehaviorProofTests" name="DuplicateTitles_RenderDistinctly_AndOpenChatUsesOriginalKeys" />
+    </UnitTest>
+    <UnitTest name="OpenClaw.Tray.UITests.AccessibilityScanTests.Page_PassesAccessibilityScan(pageName: &quot;SessionsPage&quot;, pageTag: &quot;sessions&quot;, pageMarkerAutomationId: &quot;SessionsPageMarker&quot;)" storage="[redacted-path]" id="cdc83721-8468-a377-bc64-80b15ffa46ee">
+      <Execution id="0de6b030-55b0-4398-a7d1-bfc3997334cb" />
+      <TestMethod codeBase="[redacted-path]" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="OpenClaw.Tray.UITests.AccessibilityScanTests" name="Page_PassesAccessibilityScan" />
+    </UnitTest>
+    <UnitTest name="OpenClaw.Tray.UITests.AccessibilityScanTests.Page_PassesAccessibilityScan(pageName: &quot;ChatPage&quot;, pageTag: &quot;chat&quot;, pageMarkerAutomationId: &quot;ChatComposerInput&quot;)" storage="[redacted-path]" id="53e9f7d2-6567-969d-e9af-306ac0ebad69">
+      <Execution id="ab57df07-7f21-462e-a08b-835a663ddd67" />
+      <TestMethod codeBase="[redacted-path]" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="OpenClaw.Tray.UITests.AccessibilityScanTests" name="Page_PassesAccessibilityScan" />
+    </UnitTest>
+    <UnitTest name="OpenClaw.Tray.UITests.AccessibilityScanTests.Page_PassesAccessibilityScan(pageName: &quot;WorkspacePage&quot;, pageTag: &quot;agent:main:workspace&quot;, pageMarkerAutomationId: &quot;WorkspacePageMarker&quot;)" storage="[redacted-path]" id="46dba8c2-25da-4f17-7f5c-5fb86609a738">
+      <Execution id="84af208e-cb00-4072-be99-b3a4005b96a1" />
+      <TestMethod codeBase="[redacted-path]" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="OpenClaw.Tray.UITests.AccessibilityScanTests" name="Page_PassesAccessibilityScan" />
+    </UnitTest>
+    <UnitTest name="OpenClaw.Tray.UITests.AccessibilityScanTests.Page_PassesAccessibilityScan(pageName: &quot;AboutPage&quot;, pageTag: &quot;about&quot;, pageMarkerAutomationId: &quot;AboutPageMarker&quot;)" storage="[redacted-path]" id="57409742-86cb-9a30-63a1-bd36c066f6fc">
+      <Execution id="e3797ae1-8a6c-4f2a-8915-fdc9de681c72" />
+      <TestMethod codeBase="[redacted-path]" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="OpenClaw.Tray.UITests.AccessibilityScanTests" name="Page_PassesAccessibilityScan" />
+    </UnitTest>
+    <UnitTest name="OpenClaw.Tray.UITests.AccessibilityScanTests.Page_PassesAccessibilityScan(pageName: &quot;ChatPage&quot;, pageTag: &quot;workspace&quot;, pageMarkerAutomationId: &quot;ChatComposerInput&quot;)" storage="[redacted-path]" id="09782ea8-05a9-2536-d1b8-aca152b9b48a">
+      <Execution id="8f514016-c31c-4229-bed8-d0dc873c1b31" />
+      <TestMethod codeBase="[redacted-path]" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="OpenClaw.Tray.UITests.AccessibilityScanTests" name="Page_PassesAccessibilityScan" />
+    </UnitTest>
+    <UnitTest name="OpenClaw.Tray.UITests.ReactorChatLayoutProofTests.SubagentWait_StatusChangesPreserveFocusAndAccessibleOrder" storage="[redacted-path]" id="1a6de53c-cdf0-d781-9745-89300c088048">
+      <Execution id="0c2bf3ea-fb36-4a46-8c4a-fef5306b803d" />
+      <TestMethod codeBase="[redacted-path]" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="OpenClaw.Tray.UITests.ReactorChatLayoutProofTests" name="SubagentWait_StatusChangesPreserveFocusAndAccessibleOrder" />
+    </UnitTest>
+    <UnitTest name="OpenClaw.Tray.UITests.ReactorChatLayoutProofTests.SubagentWait_NamesCurrentWorkAndAttentionInlineWithoutTokenNoise(width: 480)" storage="[redacted-path]" id="b68fa210-ba57-eaa8-660c-0e82c9337f53">
+      <Execution id="391f65fb-e866-4310-8532-b6feadbf563c" />
+      <TestMethod codeBase="[redacted-path]" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="OpenClaw.Tray.UITests.ReactorChatLayoutProofTests" name="SubagentWait_NamesCurrentWorkAndAttentionInlineWithoutTokenNoise" />
+    </UnitTest>
+    <UnitTest name="OpenClaw.Tray.UITests.AccessibilityScanTests.ChatComposerControls_ExposeOnscreenLayoutThroughUia" storage="[redacted-path]" id="adc487d2-9a2d-58f1-dc9c-d81dc8651cba">
+      <Execution id="4891ecf2-cf74-4b57-926d-8801c38c7e84" />
+      <TestMethod codeBase="[redacted-path]" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="OpenClaw.Tray.UITests.AccessibilityScanTests" name="ChatComposerControls_ExposeOnscreenLayoutThroughUia" />
+    </UnitTest>
+    <UnitTest name="OpenClaw.Tray.UITests.AccessibilityScanTests.Page_PassesAccessibilityScan(pageName: &quot;SystemsPage&quot;, pageTag: &quot;systems&quot;, pageMarkerAutomationId: &quot;SystemsPageMarker&quot;)" storage="[redacted-path]" id="e14413d8-6e87-b380-d608-0d72c9571489">
+      <Execution id="8f6a09eb-bcaa-4310-b717-c0a6d7799752" />
+      <TestMethod codeBase="[redacted-path]" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="OpenClaw.Tray.UITests.AccessibilityScanTests" name="Page_PassesAccessibilityScan" />
+    </UnitTest>
+    <UnitTest name="OpenClaw.Tray.UITests.GatewayFixtureUiTests.ConfigActions_ExposeNamesAfterSyntheticLocalEdit" storage="[redacted-path]" id="fcc8df5c-af89-d0bf-104a-7fd18ac613d8">
+      <Execution id="9839dd3f-e1a5-443b-ba25-019c3762d984" />
+      <TestMethod codeBase="[redacted-path]" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="OpenClaw.Tray.UITests.GatewayFixtureUiTests" name="ConfigActions_ExposeNamesAfterSyntheticLocalEdit" />
+    </UnitTest>
+    <UnitTest name="OpenClaw.Tray.UITests.HistoryCollisionScreenshotProofTests.HistoryReplay_ShowsFlattenedBashIdentityWithoutCollision" storage="[redacted-path]" id="5e711195-60fa-aae2-23f1-664d7bd3f2b4">
+      <Execution id="d565fc00-3ee7-4e6e-ad6f-78208289d8cd" />
+      <TestMethod codeBase="[redacted-path]" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="OpenClaw.Tray.UITests.HistoryCollisionScreenshotProofTests" name="HistoryReplay_ShowsFlattenedBashIdentityWithoutCollision" />
+    </UnitTest>
+    <UnitTest name="OpenClaw.Tray.UITests.AccessibilityScanTests.SettingsExpanders_ExposeNamesWhenExpandedAndCollapsed(pageTag: &quot;settings&quot;, pageName: &quot;SettingsPage&quot;, pageMarkerAutomationId: &quot;SettingsPageMarker&quot;, automationId: &quot;GeneralNotificationsCard&quot;, expectedName: &quot;Show notifications&quot;)" storage="[redacted-path]" id="ade66f52-4071-8805-63c4-cd1a56f1c27a">
+      <Execution id="6a999a3f-1b0c-4917-b995-bc59e1db0cdc" />
+      <TestMethod codeBase="[redacted-path]" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="OpenClaw.Tray.UITests.AccessibilityScanTests" name="SettingsExpanders_ExposeNamesWhenExpandedAndCollapsed" />
+    </UnitTest>
+    <UnitTest name="OpenClaw.Tray.UITests.AccessibilityScanTests.Page_PassesAccessibilityScan(pageName: &quot;NotificationsPage&quot;, pageTag: &quot;notifications&quot;, pageMarkerAutomationId: &quot;NotificationsPageMarker&quot;)" storage="[redacted-path]" id="412ff651-d3f5-1789-8485-6be2073bbb96">
+      <Execution id="ef15ba0d-2204-4df0-a243-0c5c685af3c8" />
+      <TestMethod codeBase="[redacted-path]" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="OpenClaw.Tray.UITests.AccessibilityScanTests" name="Page_PassesAccessibilityScan" />
+    </UnitTest>
+    <UnitTest name="OpenClaw.Tray.UITests.AccessibilityScanTests.AutomationsDisconnected_PassesAccessibilityInBothThemes(theme: &quot;Light&quot;)" storage="[redacted-path]" id="750f2a18-dc73-f478-02e1-5082d08210b0">
+      <Execution id="c222b75c-32f8-4108-9e86-bf6ad27f0d17" />
+      <TestMethod codeBase="[redacted-path]" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="OpenClaw.Tray.UITests.AccessibilityScanTests" name="AutomationsDisconnected_PassesAccessibilityInBothThemes" />
+    </UnitTest>
+    <UnitTest name="OpenClaw.Tray.UITests.AccessibilityScanTests.Page_PassesAccessibilityScan(pageName: &quot;DashboardsPage&quot;, pageTag: &quot;dashboards&quot;, pageMarkerAutomationId: &quot;DashboardsOpenConnection&quot;)" storage="[redacted-path]" id="1fab0f1c-132f-62eb-d739-61ca20cc2dcd">
+      <Execution id="a31e3ca6-4de0-4f35-bd6a-af6cb9ab73e9" />
+      <TestMethod codeBase="[redacted-path]" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="OpenClaw.Tray.UITests.AccessibilityScanTests" name="Page_PassesAccessibilityScan" />
+    </UnitTest>
+    <UnitTest name="OpenClaw.Tray.UITests.GatewayFixtureUiTests.ConnectionGlancePills_ExplainTheirStateAndOpenTheMatchingDashboardViews" storage="[redacted-path]" id="2301a1c4-718a-c958-d3ca-03fadbea6434">
+      <Execution id="778980e6-175a-4b85-8202-68e6e1da5005" />
+      <TestMethod codeBase="[redacted-path]" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="OpenClaw.Tray.UITests.GatewayFixtureUiTests" name="ConnectionGlancePills_ExplainTheirStateAndOpenTheMatchingDashboardViews" />
+    </UnitTest>
+    <UnitTest name="OpenClaw.Tray.UITests.AccessibilityScanTests.Page_PassesAccessibilityScan(pageName: &quot;SettingsPage&quot;, pageTag: &quot;settings&quot;, pageMarkerAutomationId: &quot;SettingsPageMarker&quot;)" storage="[redacted-path]" id="7fa9d7f3-db79-731f-9e81-b135284efbac">
+      <Execution id="dd8229c9-37fa-4afa-9b39-917f229ef26d" />
+      <TestMethod codeBase="[redacted-path]" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="OpenClaw.Tray.UITests.AccessibilityScanTests" name="Page_PassesAccessibilityScan" />
+    </UnitTest>
+    <UnitTest name="OpenClaw.Tray.UITests.AccessibilityScanTests.Page_PassesAccessibilityScan(pageName: &quot;PermissionsPage&quot;, pageTag: &quot;permissions&quot;, pageMarkerAutomationId: &quot;PermissionsPageMarker&quot;)" storage="[redacted-path]" id="11951a4d-28ed-9708-cb55-f062f46860af">
+      <Execution id="2653d5b4-48e6-451b-8653-85233c7a937d" />
+      <TestMethod codeBase="[redacted-path]" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="OpenClaw.Tray.UITests.AccessibilityScanTests" name="Page_PassesAccessibilityScan" />
+    </UnitTest>
+    <UnitTest name="OpenClaw.Tray.UITests.AccessibilityScanTests.Page_PassesAccessibilityScan(pageName: &quot;SandboxPage&quot;, pageTag: &quot;sandbox&quot;, pageMarkerAutomationId: &quot;SandboxPageMarker&quot;)" storage="[redacted-path]" id="b2507ce5-4f45-8437-b178-ac6d2c51a650">
+      <Execution id="3aa13e83-d3d6-46c3-a90d-66617cd5134c" />
+      <TestMethod codeBase="[redacted-path]" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="OpenClaw.Tray.UITests.AccessibilityScanTests" name="Page_PassesAccessibilityScan" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="e14413d8-6e87-b380-d608-0d72c9571489" executionId="8f6a09eb-bcaa-4310-b717-c0a6d7799752" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="412ff651-d3f5-1789-8485-6be2073bbb96" executionId="ef15ba0d-2204-4df0-a243-0c5c685af3c8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="42ba6e53-ff69-a2a6-e55c-9135c039223f" executionId="670eb7e5-c3f1-48d1-8fcd-75d92b31d7b7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2e6d638b-944d-a503-6a5d-c2e2b1cb89ef" executionId="fc19d0e6-4aaf-4d9b-bd55-b4eb5af8a593" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="57409742-86cb-9a30-63a1-bd36c066f6fc" executionId="e3797ae1-8a6c-4f2a-8915-fdc9de681c72" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="435ca7af-4e07-8d55-89c0-685c62022214" executionId="0b68d138-a3a9-4c41-8970-83bd5de15e17" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2aa8cec1-3eff-3c6e-913c-7bcc21e3a254" executionId="97a0ae24-2210-4bb8-ac6a-685171d9165a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="53e9f7d2-6567-969d-e9af-306ac0ebad69" executionId="ab57df07-7f21-462e-a08b-835a663ddd67" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c9d05070-cf5a-0a64-89b0-dbad9bd7698f" executionId="52eac392-4762-4767-968e-66a4b1c72ba9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e83006a6-3c4e-5b99-77e3-6ae48e24638b" executionId="67ff2eee-3172-4bf2-bed0-20eacacb7309" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6a8bf1e3-9c4c-7046-197b-92674de882b7" executionId="8461f4b8-a3c9-4034-87c5-bea7aaab7ce7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1a6de53c-cdf0-d781-9745-89300c088048" executionId="0c2bf3ea-fb36-4a46-8c4a-fef5306b803d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b68fa210-ba57-eaa8-660c-0e82c9337f53" executionId="391f65fb-e866-4310-8532-b6feadbf563c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9d1cc1ce-56a1-106d-15ba-c1019fc8db31" executionId="1ca180d9-9d32-475f-8e43-1ecbd4df5b21" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fcc8df5c-af89-d0bf-104a-7fd18ac613d8" executionId="9839dd3f-e1a5-443b-ba25-019c3762d984" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="02642e5a-9c75-3cc5-07dd-a34df490dac3" executionId="3d5652e1-0e39-48f4-9875-9c812a548da9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="46dba8c2-25da-4f17-7f5c-5fb86609a738" executionId="84af208e-cb00-4072-be99-b3a4005b96a1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="750f2a18-dc73-f478-02e1-5082d08210b0" executionId="c222b75c-32f8-4108-9e86-bf6ad27f0d17" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fd10a796-a6a0-31f4-811a-a04a0d30ae36" executionId="0b1faecc-b21b-487d-a4c1-3c283d90983e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ade66f52-4071-8805-63c4-cd1a56f1c27a" executionId="6a999a3f-1b0c-4917-b995-bc59e1db0cdc" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7fa9d7f3-db79-731f-9e81-b135284efbac" executionId="dd8229c9-37fa-4afa-9b39-917f229ef26d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="cfc7a652-bf93-f5b8-d775-98759f9a5fb1" executionId="a6f7fdff-1ad3-4ce3-9977-c117003f691a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="49b94505-0724-716a-e774-e8d5b64afe34" executionId="db8a4c8a-66dd-4872-895c-0537a13c0740" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fe922cae-9c99-512b-cd61-2c2b7436fef0" executionId="a16a786c-7205-4bba-9a85-9b4e817117af" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2301a1c4-718a-c958-d3ca-03fadbea6434" executionId="778980e6-175a-4b85-8202-68e6e1da5005" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="29eb2800-3ed1-84fc-efe2-7c178b9a03f3" executionId="1175eb58-00e8-438e-8118-ed0cdd444480" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1fab0f1c-132f-62eb-d739-61ca20cc2dcd" executionId="a31e3ca6-4de0-4f35-bd6a-af6cb9ab73e9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="278abd8d-a1a2-4f64-4ece-094a70abe6e4" executionId="f7183698-99b8-4705-b218-0e93dbc37d6d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="44c86eb2-434a-4725-0e88-bf079e6ae0c9" executionId="5eadd333-c22e-406f-989c-d6c20636b057" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5e711195-60fa-aae2-23f1-664d7bd3f2b4" executionId="d565fc00-3ee7-4e6e-ad6f-78208289d8cd" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="cfb210a6-a864-d49e-111a-190e95374078" executionId="e13a2f13-f335-4be1-828f-bff0a4cda169" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="cdc83721-8468-a377-bc64-80b15ffa46ee" executionId="0de6b030-55b0-4398-a7d1-bfc3997334cb" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="09782ea8-05a9-2536-d1b8-aca152b9b48a" executionId="8f514016-c31c-4229-bed8-d0dc873c1b31" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fdad6d27-6d5d-a0d9-a8e8-d03323d65c23" executionId="74a116fd-523e-4833-a105-c9c7d1b3a44b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="46016fba-8351-9f89-f4fd-c17694f93f48" executionId="58ac7bcc-f12c-4f55-9831-c6b9b81b2110" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="adc487d2-9a2d-58f1-dc9c-d81dc8651cba" executionId="4891ecf2-cf74-4b57-926d-8801c38c7e84" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c1d4cf71-8236-b6bc-d329-afe8c9403721" executionId="0a86670e-1664-4918-a735-df9419dd088e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="bf7b6679-d777-8fdc-f8fb-cfde8626c2e0" executionId="e56bba05-5b51-4a25-8d35-4f92c45d0de2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b2507ce5-4f45-8437-b178-ac6d2c51a650" executionId="3aa13e83-d3d6-46c3-a90d-66617cd5134c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fdf192a6-420d-4131-3a3b-ca64ddf0856c" executionId="fd22c464-897d-4af5-b16e-11f39c70eea5" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="267933fc-2b48-0dae-146a-7a985461f2be" executionId="71ba84fb-6dcb-47c5-86b5-8bbb5e390fc0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="11951a4d-28ed-9708-cb55-f062f46860af" executionId="2653d5b4-48e6-451b-8653-85233c7a937d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0b03cf35-3bf7-bce7-a104-adfdd8905972" executionId="e037937f-a3e5-40c2-9c07-7e54122ac95d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="43" executed="43" passed="43" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.1.5+1b188a7b0a (64-bit .NET 10.0.16)&#xD;
+[xUnit.net 00:00:01.17]   Discovering: OpenClaw.Tray.UITests&#xD;
+proof-dpi-trace phase=testhost process initialization: success=True; error=0; processContext=0x22; PresentationCoreLoaded=False; nativeThread=36008; thread=0x22; awareness=2; hwnd=0x0; windowContext=0x0; windowPMv2=False&#xD;
+[xUnit.net 00:00:01.52]   Discovered:  OpenClaw.Tray.UITests&#xD;
+[xUnit.net 00:00:01.56]   Starting:    OpenClaw.Tray.UITests&#xD;
+Axe scan=1; client PID=9416; app PID=47020; root HWND=0x8D07FE&#xD;
+Axe scan=1; client PID=9416; app PID=47020; root HWND=0x8D07FE&#xD;
+Axe scan=1; client PID=9416; app PID=47020; root HWND=0x8D07FE&#xD;
+Axe scan=1; client PID=9416; app PID=47020; root HWND=0x8D07FE&#xD;
+Axe scan=1; client PID=9416; app PID=47020; root HWND=0x8D07FE&#xD;
+Axe scan=1; client PID=9416; app PID=47020; root HWND=0x8D07FE&#xD;
+Axe scan=1; client PID=9416; app PID=47020; root HWND=0x8D07FE&#xD;
+Axe scan=1; client PID=9416; app PID=47020; root HWND=0x8D07FE&#xD;
+Axe scan=1; client PID=9416; app PID=47020; root HWND=0x8D07FE&#xD;
+Axe scan=1; client PID=9416; app PID=47020; root HWND=0x8D07FE&#xD;
+Axe scan=1; client PID=9416; app PID=47020; root HWND=0x8D07FE&#xD;
+Axe scan=1; client PID=9416; app PID=47020; root HWND=0x8D07FE&#xD;
+Axe scan=1; client PID=9416; app PID=47020; root HWND=0x8D07FE&#xD;
+Axe scan=1; client PID=9416; app PID=47020; root HWND=0x8D07FE&#xD;
+Axe scan=1; client PID=9416; app PID=47020; root HWND=0x8D07FE&#xD;
+Axe scan=1; client PID=9416; app PID=47020; root HWND=0x8D07FE&#xD;
+Axe scan=1; client PID=9416; app PID=47020; root HWND=0x8D07FE&#xD;
+Axe scan=1; client PID=9416; app PID=28236; root HWND=0x52084A&#xD;
+Axe scan=1; client PID=9416; app PID=14928; root HWND=0x54084A&#xD;
+Axe scan=1; client PID=9416; app PID=48768; root HWND=0x3F00744&#xD;
+Axe scan=1; client PID=9416; app PID=24352; root HWND=0x4000744&#xD;
+Axe scan=1; client PID=9416; app PID=24352; root HWND=0x4000744&#xD;
+Axe scan=1; client PID=9416; app PID=24352; root HWND=0x4000744&#xD;
+UIThreadFixture process=9416; WindowsAppSDK=2.7&#xD;
+proof-dpi-trace phase=testhost process initialization: success=False; error=5; processContext=0x22; PresentationCoreLoaded=True; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x0; windowContext=0x0; windowPMv2=False&#xD;
+proof-dpi-trace phase=testhost process initialization: PresentationCoreLoaded=True; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x0; windowContext=0x0; windowPMv2=False&#xD;
+proof-dpi-trace phase=UIThreadProc: before bootstrap; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x0; windowContext=0x0; windowPMv2=False&#xD;
+UIThreadFixture: initializing WinRT COM wrappers&#xD;
+proof-dpi-trace phase=UIThreadProc: before COM wrappers; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x0; windowContext=0x0; windowPMv2=False&#xD;
+proof-dpi-trace phase=UIThreadProc: COM wrappers initialized; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x0; windowContext=0x0; windowPMv2=False&#xD;
+UIThreadFixture: WinRT COM wrappers initialized&#xD;
+UIThreadFixture: initializing Windows App SDK bootstrap&#xD;
+UIThreadFixture: Windows App SDK bootstrap initialized&#xD;
+proof-dpi-trace phase=UIThreadProc: bootstrap complete; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x0; windowContext=0x0; windowPMv2=False&#xD;
+proof-dpi-trace phase=Application.Start: callback; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x0; windowContext=0x0; windowPMv2=False&#xD;
+proof-dpi-trace phase=Application.Start: TestApp constructed; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x0; windowContext=0x0; windowPMv2=False&#xD;
+proof-dpi-trace phase=UIThreadProc: before window creation; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x0; windowContext=0x0; windowPMv2=False&#xD;
+proof-dpi-trace phase=UIThreadProc: entering window constructor; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x0; windowContext=0x0; windowPMv2=False&#xD;
+proof-dpi-trace phase=UIThreadProc: HWND initialized; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=UIThreadProc: restored after creation; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: dispatched; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: resumed; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: dispatched; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: resumed; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+chat-proof: body start&#xD;
+proof-dpi-trace phase=RunOnUIAsync: dispatched; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: resumed; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: dispatched; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: resumed; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: dispatched; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: resumed; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: dispatched; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: resumed; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: dispatched; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: resumed; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: dispatched; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: resumed; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: dispatched; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: resumed; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: dispatched; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: resumed; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: dispatched; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: resumed; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: dispatched; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: resumed; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: dispatched; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: resumed; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+chat-proof: teardown begin&#xD;
+proof-dpi-trace phase=RunOnUIAsync: dispatched; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: resumed; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+chat-proof: popups closed&#xD;
+proof-dpi-trace phase=RunOnUIAsync: dispatched; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: resumed; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+chat-proof: window closed&#xD;
+proof-dpi-trace phase=RunOnUIAsync: dispatched; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: resumed; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: dispatched; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: resumed; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+chat-proof: body start&#xD;
+proof-dpi-trace phase=RunOnUIAsync: dispatched; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: resumed; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: dispatched; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: resumed; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: dispatched; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: resumed; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: dispatched; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: resumed; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: dispatched; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: resumed; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: dispatched; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: resumed; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+chat-proof: teardown begin&#xD;
+proof-dpi-trace phase=RunOnUIAsync: dispatched; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: resumed; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+chat-proof: popups closed&#xD;
+proof-dpi-trace phase=RunOnUIAsync: dispatched; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: resumed; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+chat-proof: window closed&#xD;
+proof-dpi-trace phase=RunOnUIAsync: dispatched; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: resumed; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: dispatched; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: resumed; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+chat-proof: body start&#xD;
+proof-dpi-trace phase=RunOnUIAsync: dispatched; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: resumed; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: dispatched; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: resumed; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: dispatched; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: resumed; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: dispatched; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: resumed; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: dispatched; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: resumed; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: dispatched; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: resumed; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+chat-proof: teardown begin&#xD;
+proof-dpi-trace phase=RunOnUIAsync: dispatched; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: resumed; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+chat-proof: popups closed&#xD;
+proof-dpi-trace phase=RunOnUIAsync: dispatched; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: resumed; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+chat-proof: window closed&#xD;
+proof-dpi-trace phase=RunOnUIAsync: dispatched; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: resumed; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: dispatched; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: resumed; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+chat-proof: body start&#xD;
+proof-dpi-trace phase=RunOnUIAsync: dispatched; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: resumed; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: dispatched; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: resumed; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+chat-proof: teardown begin&#xD;
+proof-dpi-trace phase=RunOnUIAsync: dispatched; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: resumed; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+chat-proof: popups closed&#xD;
+proof-dpi-trace phase=RunOnUIAsync: dispatched; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: resumed; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+chat-proof: window closed&#xD;
+proof-dpi-trace phase=RunOnUIAsync: dispatched; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+proof-dpi-trace phase=RunOnUIAsync: resumed; nativeThread=11864; thread=0x22; awareness=2; hwnd=0x3420054; windowContext=0x22; windowPMv2=True&#xD;
+UIThreadFixture: dispose finalizer drain begin&#xD;
+UIThreadFixture: dispose finalizer drain end&#xD;
+[xUnit.net 00:03:38.06]   Finished:    OpenClaw.Tray.UITests&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>
